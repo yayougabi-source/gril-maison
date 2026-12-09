@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بيت الشواية — Shawaya House | Grillades & Plats au Feu de Braise à Bachdjerah</title>
+  <meta name="description" content="بيت الشواية (Shawaya House) à Bachdjerah : brochettes fraîches au comptoir, grillades au feu de braise, plats sur place et commandes à emporter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;500;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Entrance Curtain -->
+  <div id="intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-curtain__brand ar-text">بيت الشواية</div>
+    <div class="intro-curtain__sub">Shawaya House · Bachdjerah</div>
+    <div class="intro-curtain__bar">
+      <div class="intro-curtain__progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="Accueil بيت الشواية Shawaya House">
+        <span class="brand-logo__mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c1 3 4 4 4 8a4 4 0 1 1-8 0c0-2 1-3 2-5" />
+            <path d="M5 19h14" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__ar">بيت الشواية</span>
+          <span class="brand-logo__en">Shawaya House</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html" class="btn-ghost-nav is-active">Accueil</a>
+        <a href="a-propos.html" class="btn-ghost-nav">À Propos</a>
+        <a href="services.html" class="btn-ghost-nav">Services &amp; Carte</a>
+        <a href="contact.html" class="btn-ghost-nav">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0794980494" class="btn-bone-pill btn-bone-pill--phone">0794 98 04 94</a>
+        <button type="button" class="btn-primary header-cart-btn" data-open-drawer>
+          <span>Ma Commande</span>
+          <span class="header-cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="mobile-drawer__links">
+      <a href="index.html" class="mobile-drawer__link is-active"><span>Accueil</span><span>→</span></a>
+      <a href="a-propos.html" class="mobile-drawer__link"><span>À Propos</span><span>→</span></a>
+      <a href="services.html" class="mobile-drawer__link"><span>Services &amp; Carte</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link"><span>Contact</span><span>→</span></a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <a href="tel:0794980494" class="btn-bone-pill" style="width: 100%;">Appeler · 0794 98 04 94</a>
+      <button type="button" class="btn-primary" style="width: 100%;" data-open-drawer>Voir ma commande (<span data-cart-count>0</span>)</button>
+    </div>
+  </div>
+
+  <!-- Full-Screen Immersive Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <div class="hero__eyebrow-row gsap-hero-fade">
+          <span class="eyebrow">P496+HXH, Bachdjerah · Alger</span>
+          <span class="pill-tag pill-tag--bone">Sur place &amp; À emporter</span>
+        </div>
+
+        <h1 class="display-title hero__title">
+          <span class="hero__line-mask">
+            <span class="hero__line-inner">Les grillades du comptoir,</span>
+          </span>
+          <span class="hero__line-mask">
+            <span class="hero__line-inner">
+              <span class="script-keyword-wrap">
+                saisies
+                <svg class="script-underline-svg" viewBox="0 0 260 18" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="script-underline-path" d="M4,12 C75,3 175,4 256,11" />
+                </svg>
+              </span>
+              à la braise.
+            </span>
+          </span>
+        </h1>
+
+        <div class="hero__script-callout gsap-hero-fade">
+          <span class="script-note">préparées sous vos yeux — dès 20 DA</span>
+        </div>
+
+        <p class="subheading hero__subhead gsap-hero-fade">
+          Chez <strong class="ar-text" style="color: var(--color-ink-black);">بيت الشواية</strong> (Shawaya House), choisissez vos brochettes fraîches en vitrine, installez-vous à table ou emportez nos plats chauds et sandwichs gourmands.
+        </p>
+
+        <div class="hero__cta-row gsap-hero-fade">
+          <a href="services.html" class="btn-primary">Découvrir toute la carte</a>
+          <a href="contact.html" class="btn-orange-outline">Commander ou réserver</a>
+        </div>
+      </div>
+
+      <!-- 40px Hero Plate with Real Charcoal Grill Photography + Scroll Parallax -->
+      <div class="hero-plate-wrap">
+        <div class="hero-plate">
+          <img
+            src="ree1-byt-alshwayh-dishes-2026-04-3.jpg"
+            alt="Brochettes saisies sur le gril fumant de بيت الشواية Shawaya House"
+            class="hero-plate__img"
+          />
+          <div class="hero-plate__scrim"></div>
+          <div class="hero-plate__hud">
+            <div class="hero-plate__top-tags">
+              <span class="pill-tag">Cuisson minute au charbon</span>
+              <span class="pill-tag pill-tag--lime">Ouvert tous les jours · Bachdjerah</span>
+            </div>
+
+            <div class="hero-plate__bottom">
+              <div class="hero-plate__stat-group">
+                <div class="hero-plate__stat-pill">
+                  <span class="hero-plate__stat-value" data-count-to="20" data-count-suffix=" DA">20 DA</span>
+                  <span class="hero-plate__stat-label">Brochettes à partir de</span>
+                </div>
+                <div class="hero-plate__stat-pill">
+                  <span class="hero-plate__stat-value" data-count-to="26" data-count-suffix="+">26+</span>
+                  <span class="hero-plate__stat-label">Choix brochettes, plats &amp; entrées</span>
+                </div>
+                <div class="hero-plate__stat-pill">
+                  <span class="hero-plate__stat-value">100%</span>
+                  <span class="hero-plate__stat-label">Sur place &amp; À emporter</span>
+                </div>
+              </div>
+              <a href="#carte-apercu" class="btn-bone-pill" style="pointer-events: auto;">Voir les prix ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Menu Ticker -->
+    <div class="ticker-band" aria-label="Aperçu des spécialités">
+      <div id="ticker-track" class="ticker-track">
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">سكالوب</span> Escalope 20 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">شوارمة</span> Chawarma 25 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">مرقاز</span> Merguez 40 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">كباب</span> Kebab 50 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">كبدة غنمي</span> Foie d’agneau 60 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">ملفوف</span> Malfouf 120 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">فيونداشي</span> Viandachi 120 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">السمان</span> Caille grillée 200 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">كويس ماريني</span> Cuisse Marinée 250 DA</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> <span class="ar-text">شربات</span> Cherbet maison 30 DA</span>
+      </div>
+    </div>
+
+    <!-- Comparison Section: Warm Bone Card vs Ink Black Card -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <span class="eyebrow">Deux façons de profiter</span>
+          <h2 class="heading-lg">
+            À table chez nous ou
+            <span class="script-keyword-wrap">
+              chez vous
+              <svg class="script-underline-svg" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true">
+                <path class="script-underline-path" d="M4,11 C75,3 145,4 216,10" />
+              </svg>
+            </span>
+          </h2>
+          <p class="subheading">Que vous souhaitiez partager un repas chaud en salle à Bachdjerah ou emporter des brochettes et sandwichs sur le pouce, la fraîcheur reste identique.</p>
+        </div>
+
+        <div class="comparison-grid">
+          <!-- Warm Bone Card: Takeaway -->
+          <article class="comparison-card comparison-card--bone">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                <span class="pill-tag">Commandes Externes</span>
+                <span class="ar-text" style="font-weight: 700;">للطلبات الخارجية</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: 10px;">À Emporter &amp; Sandwichs</h3>
+              <p class="body-md" style="color: var(--color-smoke); margin-bottom: 20px;">
+                Baguettes croustillantes garnies de brochettes fraîchement grillées, frites dorées et sauce maison, ou plateaux prêts à déguster.
+              </p>
+              <div class="photo-frame photo-frame--crop-bl comparison-card__photo" style="margin-bottom: 20px;">
+                <img src="rfd2-byt-alshwayh-food-2026-04-4.jpg" alt="Sandwich grillades et frites à emporter" />
+              </div>
+              <ul class="comparison-list">
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--dark">✓</span>
+                  <span>Sandwichs généreux préparés à la minute</span>
+                </li>
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--dark">✓</span>
+                  <span>Barquettes familiales de brochettes mixtes</span>
+                </li>
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--dark">✓</span>
+                  <span>Pré-commande rapide par téléphone : 0794 98 04 94</span>
+                </li>
+              </ul>
+            </div>
+            <a href="services.html" class="btn-bone-pill" style="background: var(--color-paper-white); border: 1px solid var(--color-hairline); align-self: flex-start;">Composer à emporter →</a>
+          </article>
+
+          <!-- Ink Black Card: Dine-In -->
+          <article class="comparison-card comparison-card--black">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                <span class="pill-tag pill-tag--lime">Sur Place · Bachdjerah</span>
+                <span class="ar-text" style="font-weight: 700; color: var(--color-lime-highlighter);">على الطاولة</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: 10px;">Assiettes Complètes à Table</h3>
+              <p class="body-md" style="color: rgba(255,255,255,0.75); margin-bottom: 20px;">
+                Installez-vous confortablement dans notre salle. Choisissez vos piques au comptoir vitré et dégustez-les fumantes avec salades, hmiss et cherbet.
+              </p>
+              <div class="photo-frame photo-frame--crop-bl comparison-card__photo" style="margin-bottom: 20px;">
+                <img src="r712-byt-alshwayh-filet-mignon.jpg" alt="Assiette complète viandachi, frites, olives et salade" />
+              </div>
+              <ul class="comparison-list">
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--lime">✓</span>
+                  <span>Assiettes dressées avec frites, olives, salade &amp; sauce</span>
+                </li>
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--lime">✓</span>
+                  <span>Salle propre et familiale pour groupes &amp; familles</span>
+                </li>
+                <li class="comparison-list__item">
+                  <span class="circle-mark circle-mark--lime">✓</span>
+                  <span>Service continu et ambiance chaleureuse de quartier</span>
+                </li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-primary" style="align-self: flex-start;">Réserver une table →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabbed Experience Section (7shifts Signature Orange Left + White Right) -->
+    <section class="section section--bone">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <span class="eyebrow">L’expérience بيت الشواية</span>
+          <h2 class="heading-lg">Du comptoir vitré à votre assiette</h2>
+          <p class="subheading">Explorez chaque étape de notre savoir-faire : transparence, braise ardente et générosité algéroise.</p>
+        </div>
+
+        <div class="tabs-nav" role="tablist" aria-label="Étapes de service">
+          <button type="button" class="tab-btn is-active" data-tab-target="comptoir">1. Le Comptoir Frais</button>
+          <button type="button" class="tab-btn" data-tab-target="braise">2. Le Feu de Braise</button>
+          <button type="button" class="tab-btn" data-tab-target="surplace">3. Sur Place</button>
+          <button type="button" class="tab-btn" data-tab-target="emporter">4. À Emporter</button>
+        </div>
+
+        <div id="tab-feature-split" class="tabbed-split gsap-reveal">
+          <div class="tabbed-panel-orange">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+              <span id="tab-feature-tag" class="pill-tag">Vitrine Réfrigérée · Choix Direct</span>
+              <span class="ar-text" style="color: var(--color-paper-white); font-weight: 700;">جودة طازجة</span>
+            </div>
+            <div class="tabbed-device-frame photo-frame photo-frame--crop-bl">
+              <img
+                id="tab-feature-img"
+                src="rf7f-byt-alshwayh-food-2026-04-3.jpg"
+                alt="Comptoir vitré de brochettes fraîches Shawaya House"
+              />
+            </div>
+          </div>
+
+          <div class="tabbed-panel-white">
+            <div>
+              <h3 id="tab-feature-title" class="heading-sm" style="margin-bottom: 12px;">
+                Choisissez vos brochettes fraîches directement au comptoir
+              </h3>
+              <p id="tab-feature-desc" class="body-md" style="color: var(--color-smoke); margin-bottom: 20px;">
+                Chaque matin, nos brochettes d’escalope, viande, foie d’agneau, merguez et malfouf sont préparées à la main et disposées en vitrine sur lit de persil frais et poivrons.
+              </p>
+              <div id="tab-feature-bullets" class="tabbed-feature-bullets">
+                <div class="tabbed-feature-bullet">
+                  <span class="circle-mark circle-mark--dark" style="width: 20px; height: 20px; font-size: 11px;">✓</span>
+                  <span>Transparence totale : vous voyez exactement la fraîcheur de chaque pièce.</span>
+                </div>
+                <div class="tabbed-feature-bullet">
+                  <span class="circle-mark circle-mark--dark" style="width: 20px; height: 20px; font-size: 11px;">✓</span>
+                  <span>Brochettes à l’unité dès 20 DA pour composer votre assiette au goût de chacun.</span>
+                </div>
+                <div class="tabbed-feature-bullet">
+                  <span class="circle-mark circle-mark--dark" style="width: 20px; height: 20px; font-size: 11px;">✓</span>
+                  <span>Marinades maison (Chawarma, Mariné Royal, Cuisse Marinée) préparées sur place.</span>
+                </div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+              <a href="services.html" class="btn-primary">Voir tous les tarifs</a>
+              <a href="a-propos.html" class="btn-bone-pill">Notre histoire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Card Rotating Pastel / Navy Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <span class="eyebrow">Nos univers culinaires</span>
+          <h2 class="heading-lg">Une carte pensée pour toutes les envies</h2>
+          <p class="subheading">Des prix justes et compétitifs (<span class="ar-text">أسعار تنافسية</span>) sans jamais faire de compromis sur la qualité des viandes.</p>
+        </div>
+
+        <div class="pastel-grid">
+          <article class="pastel-card pastel-card--lavender">
+            <div>
+              <div class="pastel-card__icon">01</div>
+              <h3 class="heading-sm" style="margin-top: 18px; margin-bottom: 10px;">Brochettes Classiques</h3>
+              <p class="body-md">Escalope (20 DA), Chawarma (25 DA), Merguez (40 DA), Viande (40 DA), Kebda &amp; Kebab (50 DA).</p>
+            </div>
+            <span class="pill-tag" style="align-self: flex-start;">Dès 20 DA / pique</span>
+          </article>
+
+          <article class="pastel-card pastel-card--ice">
+            <div>
+              <div class="pastel-card__icon">02</div>
+              <h3 class="heading-sm" style="margin-top: 18px; margin-bottom: 10px;">Spécialités &amp; Marinades</h3>
+              <p class="body-md">Mariné Royal (100 DA), Viandachi &amp; Malfouf (120 DA), Caille grillée (200 DA), Cuisse Marinée (250 DA).</p>
+            </div>
+            <span class="pill-tag" style="align-self: flex-start;">Savoir-faire du chef</span>
+          </article>
+
+          <article class="pastel-card pastel-card--lilac">
+            <div>
+              <div class="pastel-card__icon">03</div>
+              <h3 class="heading-sm" style="margin-top: 18px; margin-bottom: 10px;">Entrées &amp; Salades</h3>
+              <p class="body-md">Bourek chaud (70 DA), Frites dorées (80/120 DA), Hmiss braisé (100 DA), Camembert (100 DA), Salades fraîches.</p>
+            </div>
+            <span class="pill-tag" style="align-self: flex-start;">Accompagnements frais</span>
+          </article>
+
+          <article class="pastel-card pastel-card--navy">
+            <div>
+              <div class="pastel-card__icon">04</div>
+              <h3 class="heading-sm" style="margin-top: 18px; margin-bottom: 10px;">Cherbet &amp; Boissons</h3>
+              <p class="body-md" style="color: rgba(255,255,255,0.84);">Cherbet citron maison à 30 DA, canettes fraîches (50–80 DA) et grandes bouteilles familiales (120 DA).</p>
+            </div>
+            <span class="pill-tag pill-tag--lime" style="align-self: flex-start;">Fraîcheur garantie</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Dark Photographic Band (40px top radius + Lime Highlighter) -->
+    <section class="dark-photo-band">
+      <img
+        src="r687-design-byt-alshwayh-2026-04-2.jpg"
+        alt="Flammes ardentes du gril Shawaya House"
+        class="dark-photo-band__bg"
+      />
+      <div class="dark-photo-band__overlay"></div>
+      <div class="container dark-photo-band__inner">
+        <div class="section-header gsap-reveal" style="margin-bottom: 24px;">
+          <span class="eyebrow eyebrow--dark">Au cœur de Bachdjerah</span>
+          <h2 class="heading-lg" style="color: var(--color-paper-white);">
+            Le goût authentique de la braise,
+            <span class="lime-highlight">midi et soir.</span>
+          </h2>
+          <p class="subheading" style="color: rgba(255,255,255,0.78);">
+            Des habitués du quartier aux familles venues de tout Alger, nos six incontournables reviennent sur chaque table.
+          </p>
+        </div>
+
+        <div class="trust-logo-grid gsap-reveal">
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">كويس ماريني</span>
+            <span class="pill-tag">Cuisse Marinée · 250 DA</span>
+          </div>
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">السمان</span>
+            <span class="pill-tag">Caille Grillée · 200 DA</span>
+          </div>
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">ملفوف</span>
+            <span class="pill-tag">Malfouf · 120 DA</span>
+          </div>
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">فيونداشي</span>
+            <span class="pill-tag">Viandachi · 120 DA</span>
+          </div>
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">كبدة غنمي</span>
+            <span class="pill-tag">Foie d’agneau · 60 DA</span>
+          </div>
+          <div class="trust-logo-item">
+            <span class="trust-logo-item__name ar-text">مرقاز</span>
+            <span class="pill-tag">Merguez · 40 DA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Preview Section -->
+    <section id="carte-apercu" class="section section--bone">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <span class="eyebrow">La Carte en Direct</span>
+          <h2 class="heading-lg">Composez votre commande</h2>
+          <p class="subheading">Filtrez nos spécialités et ajoutez vos articles pour préparer votre panier sur place ou à emporter.</p>
+        </div>
+
+        <div class="menu-filter-bar" role="group" aria-label="Filtrer le menu">
+          <button type="button" class="filter-pill is-active" data-menu-filter="all">Tout voir</button>
+          <button type="button" class="filter-pill" data-menu-filter="brochettes">Brochettes</button>
+          <button type="button" class="filter-pill" data-menu-filter="specialites">Spécialités</button>
+          <button type="button" class="filter-pill" data-menu-filter="accompagnements">Entrées &amp; Salades</button>
+          <button type="button" class="filter-pill" data-menu-filter="boissons">Boissons</button>
+        </div>
+
+        <div id="home-menu-preview" class="menu-grid"></div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="services.html" class="btn-primary">Afficher les 26 articles de la carte →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Photos Gallery Mosaic -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--left gsap-reveal">
+          <span class="eyebrow">Dans nos cuisines &amp; en salle</span>
+          <h2 class="heading-lg">Des photos réelles, sans filtre</h2>
+        </div>
+
+        <div class="gallery-mosaic">
+          <div class="gallery-tile gallery-tile--span-7 photo-frame photo-frame--crop-br gsap-photo-reveal">
+            <img src="r07b-byt-alshwayh-french-fries-2026-04.jpg" alt="Assiette de cuisse marinée grillée avec frites et salade" />
+            <span class="pill-tag gallery-tile__caption">Cuisse Marinée &amp; Frites Maison</span>
+          </div>
+          <div class="gallery-tile gallery-tile--span-5 photo-frame photo-frame--crop-bl gsap-photo-reveal">
+            <img src="rccb-byt-alshwayh-interior-2026-04-2.jpg" alt="Salle du restaurant بيت الشواية à Bachdjerah" />
+            <span class="pill-tag gallery-tile__caption">Notre salle à Bachdjerah</span>
+          </div>
+          <div class="gallery-tile gallery-tile--span-4 photo-frame photo-frame--crop-br gsap-photo-reveal">
+            <img src="r89b-dishes-byt-alshwayh-2026-04-3.jpg" alt="Brochette kebab saisissant sur les braises rouges" />
+            <span class="pill-tag gallery-tile__caption">Kebab sur braise vive</span>
+          </div>
+          <div class="gallery-tile gallery-tile--span-4 photo-frame photo-frame--crop-bl gsap-photo-reveal">
+            <img src="r39d-byt-alshwayh-meals-2026-04-4.jpg" alt="Plateaux de brochettes mixtes et frites" />
+            <span class="pill-tag gallery-tile__caption">Plateaux à partager</span>
+          </div>
+          <div class="gallery-tile gallery-tile--span-4 photo-frame photo-frame--crop-br gsap-photo-reveal">
+            <img src="r336-byt-alshwayh-cheese-plate.jpg" alt="Assiette de camembert et salades fraîches" />
+            <span class="pill-tag gallery-tile__caption">Camembert &amp; Salades</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Conversion Section -->
+    <section class="section section--bone">
+      <div class="container">
+        <div class="comparison-card comparison-card--black gsap-reveal" style="padding: 44px 36px; text-align: center; align-items: center;">
+          <span class="pill-tag pill-tag--lime">P496+HXH, Bachdjerah</span>
+          <h2 class="heading-lg" style="max-width: 720px; color: var(--color-paper-white);">
+            Prêt pour une vraie grillade au feu de bois ce soir ?
+          </h2>
+          <p class="subheading" style="max-width: 560px; color: rgba(255,255,255,0.78);">
+            Passez directement au restaurant, réservez votre table ou appelez pour préparer votre commande à emporter.
+          </p>
+          <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px;">
+            <a href="tel:0794980494" class="btn-primary">Appeler · 0794 98 04 94</a>
+            <a href="contact.html" class="btn-orange-outline">Voir adresse &amp; horaires</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Order Drawer -->
+  <div id="order-drawer-backdrop" class="order-drawer-backdrop"></div>
+  <aside id="order-drawer" class="order-drawer" aria-label="Votre commande">
+    <div class="order-drawer__header">
+      <div>
+        <div style="font-weight: 700; font-size: 18px;">Votre sélection</div>
+        <div class="caption-text" style="color: var(--color-smoke);">بيت الشواية · Shawaya House</div>
+      </div>
+      <button type="button" class="btn-bone-pill" style="padding: 6px 14px; font-size: 14px;" data-close-drawer>Fermer ✕</button>
+    </div>
+
+    <div id="cart-items-list" class="order-drawer__body"></div>
+
+    <div class="order-drawer__footer">
+      <div style="display: flex; gap: 12px; font-size: 14px;">
+        <label style="display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+          <input type="radio" name="drawer-mode" value="À emporter" checked /> À emporter
+        </label>
+        <label style="display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+          <input type="radio" name="drawer-mode" value="Sur place" /> Sur place
+        </label>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between; font-size: 18px; font-weight: 700;">
+        <span>Total estimé</span>
+        <span id="cart-total-amount" style="color: var(--color-indigo-bolt);">0 DA</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1.6fr; gap: 10px;">
+        <button type="button" id="cart-clear-btn" class="btn-bone-pill" style="background: var(--color-paper-white);">Vider</button>
+        <button type="button" id="cart-send-btn" class="btn-primary">Envoyer par email</button>
+      </div>
+      <a href="tel:0794980494" class="btn-orange-outline" style="width: 100%;">Ou appeler le 0794 98 04 94</a>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 14px;">
+            <span class="ar-text" style="font-size: 24px; font-weight: 700;">بيت الشواية</span>
+            <span class="pill-tag pill-tag--lime">Shawaya House</span>
+          </div>
+          <p class="body-md" style="color: rgba(255,255,255,0.72); max-width: 300px;">
+            Grillades authentiques au feu de braise, brochettes fraîches au comptoir et plats préparés minute sur place ou à emporter à Bachdjerah.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col__title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="a-propos.html" class="footer-link">À Propos</a></li>
+            <li><a href="services.html" class="footer-link">Services &amp; Carte</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col__title">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Dégustation sur place</a></li>
+            <li><a href="services.html" class="footer-link">Commandes à emporter</a></li>
+            <li><a href="services.html" class="footer-link">Plateaux &amp; Groupes</a></li>
+            <li><a href="services.html" class="footer-link">Menu complet en DA</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col__title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:0794980494" class="footer-link">Tél : 0794 98 04 94</a></li>
+            <li><a href="mailto:shawaya_house@hotmail.com" class="footer-link">shawaya_house@hotmail.com</a></li>
+            <li><span class="footer-link">Adresse : P496+HXH, Bachdjerah</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 بيت الشواية — Shawaya House. Tous droits réservés.</span>
+        <span>P496+HXH, Bachdjerah · Alger</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

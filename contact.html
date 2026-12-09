@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Réservation — بيت الشواية | Shawaya House Bachdjerah</title>
+  <meta name="description" content="Contactez بيت الشواية (Shawaya House) à P496+HXH, Bachdjerah : téléphone 0794980494, email shawaya_house@hotmail.com. Réservez votre table ou commandez à emporter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;500;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="Accueil بيت الشواية Shawaya House">
+        <span class="brand-logo__mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c1 3 4 4 4 8a4 4 0 1 1-8 0c0-2 1-3 2-5" />
+            <path d="M5 19h14" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__ar">بيت الشواية</span>
+          <span class="brand-logo__en">Shawaya House</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html" class="btn-ghost-nav">Accueil</a>
+        <a href="a-propos.html" class="btn-ghost-nav">À Propos</a>
+        <a href="services.html" class="btn-ghost-nav">Services &amp; Carte</a>
+        <a href="contact.html" class="btn-ghost-nav is-active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0794980494" class="btn-bone-pill btn-bone-pill--phone">0794 98 04 94</a>
+        <button type="button" class="btn-primary header-cart-btn" data-open-drawer>
+          <span>Ma Commande</span>
+          <span class="header-cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="mobile-drawer__links">
+      <a href="index.html" class="mobile-drawer__link"><span>Accueil</span><span>→</span></a>
+      <a href="a-propos.html" class="mobile-drawer__link"><span>À Propos</span><span>→</span></a>
+      <a href="services.html" class="mobile-drawer__link"><span>Services &amp; Carte</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer__link is-active"><span>Contact</span><span>→</span></a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <a href="tel:0794980494" class="btn-bone-pill" style="width: 100%;">Appeler · 0794 98 04 94</a>
+      <button type="button" class="btn-primary" style="width: 100%;" data-open-drawer>Voir ma commande (<span data-cart-count>0</span>)</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" style="min-height: auto; padding-bottom: 40px;">
+      <div class="container hero__content" style="padding-bottom: 12px;">
+        <div class="hero__eyebrow-row gsap-hero-fade">
+          <span class="eyebrow">Nous Trouver &amp; Commander</span>
+          <span class="pill-tag pill-tag--bone">P496+HXH, Bachdjerah</span>
+        </div>
+
+        <h1 class="display-title hero__title">
+          <span class="hero__line-mask">
+            <span class="hero__line-inner">Passez à table ou</span>
+          </span>
+          <span class="hero__line-mask">
+            <span class="hero__line-inner">
+              <span class="script-keyword-wrap">
+                appelez
+                <svg class="script-underline-svg" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="script-underline-path" d="M4,11 C75,3 155,4 236,10" />
+                </svg>
+              </span>
+              le comptoir.
+            </span>
+          </span>
+        </h1>
+
+        <div class="hero__script-callout gsap-hero-fade">
+          <span class="script-note">réponse rapide au 0794 98 04 94</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Cards + Form -->
+    <section class="section section--bone" style="padding-top: 48px;">
+      <div class="container">
+        <div class="comparison-grid">
+          <!-- Left: Contact Details & Map Card -->
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div class="comparison-card comparison-card--black">
+              <div>
+                <span class="pill-tag pill-tag--lime" style="margin-bottom: 16px;">Coordonnées Directes</span>
+                <h2 class="heading-md" style="margin-bottom: 16px;">بيت الشواية — Shawaya House</h2>
+                <div class="comparison-list" style="gap: 14px;">
+                  <div class="comparison-list__item">
+                    <span class="circle-mark circle-mark--lime">☎</span>
+                    <a href="tel:0794980494" style="text-decoration: underline;">0794 98 04 94</a>
+                  </div>
+                  <div class="comparison-list__item">
+                    <span class="circle-mark circle-mark--lime">✉</span>
+                    <a href="mailto:shawaya_house@hotmail.com" style="text-decoration: underline;">shawaya_house@hotmail.com</a>
+                  </div>
+                  <div class="comparison-list__item">
+                    <span class="circle-mark circle-mark--lime">⌖</span>
+                    <span>P496+HXH, Bachdjerah, Alger</span>
+                  </div>
+                </div>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="tel:0794980494" class="btn-primary">Appeler maintenant</a>
+                <a href="https://maps.google.com/?q=P496%2BHXH,+Bachdjerah" target="_blank" rel="noopener noreferrer" class="btn-orange-outline">Ouvrir dans Maps ↗</a>
+              </div>
+            </div>
+
+            <div class="comparison-card" style="background: var(--color-paper-white); border: 1px solid var(--color-hairline);">
+              <div>
+                <span class="eyebrow" style="margin-bottom: 8px;">Localisation Bachdjerah</span>
+                <h3 class="heading-sm" style="margin-bottom: 12px;">Plus Code : P496+HXH</h3>
+                <p class="body-md" style="color: var(--color-smoke); margin-bottom: 16px;">
+                  Situé au cœur de Bachdjerah, facilement accessible pour votre pause déjeuner ou vos grillades du soir sur place et à emporter.
+                </p>
+              </div>
+              <div style="border-radius: 14px; overflow: hidden; border: 1px solid var(--color-hairline); height: 220px; background: var(--color-warm-bone);">
+                <iframe
+                  title="Carte de localisation Shawaya House Bachdjerah"
+                  src="https://www.google.com/maps?q=P496%2BHXH,+Bachdjerah&output=embed"
+                  width="100%"
+                  height="100%"
+                  style="border: 0;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Booking / Takeaway Pre-order Form -->
+          <div class="comparison-card" style="background: var(--color-paper-white); border: 1px solid var(--color-hairline);">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 8px;">Réservation &amp; Pré-commande</span>
+              <h2 class="heading-md" style="margin-bottom: 10px;">Préparez votre passage</h2>
+              <p class="body-md" style="color: var(--color-smoke); margin-bottom: 24px;">
+                Indiquez le service souhaité (à table ou commande externe à emporter) et nous préparons votre message prêt à envoyer.
+              </p>
+
+              <form id="contact-form" class="form-grid">
+                <div class="field-group">
+                  <label class="field-label" for="contact-name">Nom complet</label>
+                  <input id="contact-name" name="name" type="text" class="field-input" placeholder="Ex : Karim Benali" required />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contact-phone">Téléphone</label>
+                  <input id="contact-phone" name="phone" type="tel" class="field-input" placeholder="07XX XX XX XX" required />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contact-service">Type de service</label>
+                  <select id="contact-service" name="service" class="field-input">
+                    <option value="Table sur place (على الطاولة)">Table sur place (على الطاولة)</option>
+                    <option value="Commande à emporter (للطلبات الخارجية)">Commande à emporter (للطلبات الخارجية)</option>
+                    <option value="Plateau groupe / famille">Plateau groupe / famille</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contact-people">Nombre de personnes</label>
+                  <input id="contact-people" name="people" type="number" min="1" max="30" value="2" class="field-input" />
+                </div>
+
+                <div class="field-group field-group--full">
+                  <label class="field-label" for="contact-message">Détails (brochettes souhaitées, heure de passage...)</label>
+                  <textarea id="contact-message" name="message" rows="4" class="field-input" placeholder="Ex : 6 brochettes merguez, 4 chawarma, 2 boureks, 2 cherbets pour 20h00..."></textarea>
+                </div>
+
+                <div class="field-group field-group--full" style="margin-top: 6px;">
+                  <button type="submit" class="btn-primary" style="width: 100%;">Préparer ma demande</button>
+                </div>
+              </form>
+
+              <div id="contact-form-feedback" style="display: none; margin-top: 20px; padding: 18px; border-radius: 16px; background: var(--color-ice-blue); color: var(--color-ink-black); font-size: 14px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Order Drawer -->
+  <div id="order-drawer-backdrop" class="order-drawer-backdrop"></div>
+  <aside id="order-drawer" class="order-drawer" aria-label="Votre commande">
+    <div class="order-drawer__header">
+      <div>
+        <div style="font-weight: 700; font-size: 18px;">Votre sélection</div>
+        <div class="caption-text" style="color: var(--color-smoke);">بيت الشواية · Shawaya House</div>
+      </div>
+      <button type="button" class="btn-bone-pill" style="padding: 6px 14px; font-size: 14px;" data-close-drawer>Fermer ✕</button>
+    </div>
+    <div id="cart-items-list" class="order-drawer__body"></div>
+    <div class="order-drawer__footer">
+      <div style="display: flex; gap: 12px; font-size: 14px;">
+        <label style="display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+          <input type="radio" name="drawer-mode" value="À emporter" checked /> À emporter
+        </label>
+        <label style="display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+          <input type="radio" name="drawer-mode" value="Sur place" /> Sur place
+        </label>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between; font-size: 18px; font-weight: 700;">
+        <span>Total estimé</span>
+        <span id="cart-total-amount" style="color: var(--color-indigo-bolt);">0 DA</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1.6fr; gap: 10px;">
+        <button type="button" id="cart-clear-btn" class="btn-bone-pill" style="background: var(--color-paper-white);">Vider</button>
+        <button type="button" id="cart-send-btn" class="btn-primary">Envoyer par email</button>
+      </div>
+      <a href="tel:0794980494" class="btn-orange-outline" style="width: 100%;">Ou appeler le 0794 98 04 94</a>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 14px;">
+            <span class="ar-text" style="font-size: 24px; font-weight: 700;">بيت الشواية</span>
+            <span class="pill-tag pill-tag--lime">Shawaya House</span>
+          </div>
+          <p class="body-md" style="color: rgba(255,255,255,0.72); max-width: 300px;">
+            Grillades authentiques au feu de braise, brochettes fraîches au comptoir et plats préparés minute sur place ou à emporter à Bachdjerah.
+          </p>
+        </div>
+        <div>
+          <div class="footer-col__title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="a-propos.html" class="footer-link">À Propos</a></li>
+            <li><a href="services.html" class="footer-link">Services &amp; Carte</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col__title">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Dégustation sur place</a></li>
+            <li><a href="services.html" class="footer-link">Commandes à emporter</a></li>
+            <li><a href="services.html" class="footer-link">Plateaux &amp; Groupes</a></li>
+            <li><a href="services.html" class="footer-link">Menu complet en DA</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col__title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:0794980494" class="footer-link">Tél : 0794 98 04 94</a></li>
+            <li><a href="mailto:shawaya_house@hotmail.com" class="footer-link">shawaya_house@hotmail.com</a></li>
+            <li><span class="footer-link">Adresse : P496+HXH, Bachdjerah</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 بيت الشواية — Shawaya House. Tous droits réservés.</span>
+        <span>P496+HXH, Bachdjerah · Alger</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
